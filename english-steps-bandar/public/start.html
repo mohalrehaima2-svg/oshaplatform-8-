@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B4727">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>خطوة بخطوة | تعلّم الإنجليزية خطوة بخطوة · ثبّت التطبيق</title>
+<meta name="description" content="تطبيق لتعلّم اللغة الإنجليزية خطوة بخطوة وفق Milestones in English A1: كلمات وجمل وتدريبات وتتبّع للتقدّم، ويعمل دون إنترنت بعد أول فتح. ثبّته على جوالك في دقيقة.">
+<style>
+:root{--bg:#F7F4EC;--card:#fff;--ink:#14261B;--mut:#566A5C;--line:#E3DAC3;--b:#0F5B34;--bt:#0F5B34;--g:#11804D;--y:#D9A62B;--hd1:#17753F;--hd2:#0B4727;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1A12;--card:#15271C;--ink:#EAF3EC;--mut:#A8BCAE;--line:#27402F;--b:#1A8250;--bt:#5FCB8E;--g:#3FBF8A;--y:#E0B23A}}
+:root[data-theme="dark"]{--bg:#0D1A12;--card:#15271C;--ink:#EAF3EC;--mut:#A8BCAE;--line:#27402F;--b:#1A8250;--bt:#5FCB8E;--g:#3FBF8A;--y:#E0B23A}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Segoe UI",system-ui,sans-serif;line-height:1.75}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd2);z-index:10}
+.en{direction:ltr;unicode-bidi:isolate;font-family:system-ui,Arial,sans-serif;font-weight:700}
+a{color:var(--bt)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px;background:var(--hd2);color:#fff;border-bottom:3px solid var(--y)}
+.top a{color:#fff;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--y);background:#fff}
+.pill{background:var(--y);color:#2b1a00!important;font-weight:800;border-radius:999px;padding:7px 16px;font-size:.9rem}
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;padding:34px 18px 46px;background:radial-gradient(circle at 12% -10%,rgba(232,194,90,.30),transparent 46%),repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 1px,transparent 1px 16px),repeating-linear-gradient(-45deg,rgba(255,255,255,.045) 0 1px,transparent 1px 16px),linear-gradient(160deg,var(--hd1),var(--hd2));border-radius:0 0 28px 28px;border-bottom:4px solid #E0B23A}
+.photo{width:168px;height:168px;margin:0 auto 14px;border-radius:50%;padding:5px;background:linear-gradient(150deg,#F3D27A,#D9A62B 55%,#A36A0B);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.photo img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 25%;background:#fff;border:3px solid #fff}
+.hero h1{margin:6px auto 8px;font-size:1.6rem;line-height:1.45;max-width:620px}
+.hero p{margin:0 auto 18px;max-width:560px;opacity:.93}
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-block;border:0;border-radius:14px;padding:12px 22px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.y{background:var(--y);color:#2b1a00}
+.btn.o{background:transparent;color:#fff;border:2px solid #ffffffaa}
+.note{margin-top:12px;font-size:.85rem;opacity:.85}
+main{max-width:760px;margin:0 auto;padding:6px 16px 24px}
+.sample{margin:-22px auto 4px;max-width:520px;position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:0 8px 22px rgba(20,60,35,.12);text-align:center}
+.sample .w{font-size:1.3rem}.sample ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.sample li{background:color-mix(in srgb,var(--y) 16%,var(--card));border-radius:12px;padding:4px 12px;font-size:.92rem}
+.sample li span{color:var(--mut);margin-inline-start:6px}
+h2{font-size:1.2rem;margin:26px 0 10px}
+.feats{display:grid;gap:12px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 3px 12px rgba(20,60,35,.07)}
+.f h3{margin:0 0 4px;font-size:1.05rem}.f p{margin:0;color:var(--mut);font-size:.95rem}
+.tag{display:inline-block;background:var(--line);color:var(--ink);border-radius:999px;font-size:.75rem;padding:1px 10px;margin-top:6px}
+#install{scroll-margin-top:70px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{font:inherit;cursor:pointer;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 16px;font-weight:700}
+.tabs button[aria-selected="true"]{border-color:var(--b);background:var(--b);color:#fff}
+.tabs button:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
+.panel.on{display:block}.panel ol{padding-inline-start:20px;margin:10px 0}.panel li{margin:6px 0}
+.hint{background:color-mix(in srgb,var(--y) 20%,var(--card));border-radius:12px;padding:10px 12px;margin:14px 0;font-size:.95rem}
+#ib{display:none;margin:10px 0}
+footer{text-align:center;color:var(--mut);font-size:.82rem;padding:10px 16px 30px}
+footer a{margin:0 6px}
+</style></head><body>
+<div class="top">
+ <a class="brand" href="./"><img src="bandar.jpg" alt="" onerror="this.remove()"><span>خطوة بخطوة</span></a>
+ <a class="pill" href="#install">ثبّت التطبيق</a>
+</div>
+
+<section class="hero">
+ <div class="photo"><img src="bandar.jpg" alt="صورة بندر" width="168" height="168"></div>
+ <h1>الإنجليزية خطوة بخطوة، <span class="en">Milestones in English A1</span></h1>
+ <p>كلمات وجمل وتدريبات قصيرة تتبع وحدات الكتاب، مع تتبّع لتقدّمك يومًا بعد يوم. تعمل دون إنترنت بعد أول فتح.</p>
+ <div class="cta"><a class="btn y" href="./">ابدأ التعلّم</a><a class="btn o" href="#install">ثبّت التطبيق</a></div>
+ <div class="note">مجاني، ولا حاجة لمتجر التطبيقات.</div>
+</section>
+
+<main>
+ <div class="sample" aria-label="مثال من التطبيق">
+  <div class="w en">Nice to meet you.</div>
+  <div>تشرفت بمعرفتك.</div>
+  <ul>
+   <li class="en">meet<span>يقابل</span></li>
+   <li class="en">country<span>بلد</span></li>
+   <li class="en">library<span>مكتبة</span></li>
+  </ul>
+ </div>
+
+ <h2>ماذا تجد داخل التطبيق</h2>
+ <div class="feats">
+  <div class="f"><h3>وحدات مرتبة تفتح واحدة بعد الأخرى</h3><p>كل وحدة فيها كلمات وقاعدة قصيرة وجمل تُكمل فيها الفراغ وترتيب كلمات لبناء الجملة.</p></div>
+  <div class="f"><h3>كلمات بالعربية والإنجليزية</h3><p>كل كلمة معها معناها ومثال، وتحفظ ما يعجبك في المفضلة وتراجعه متى شئت.</p></div>
+  <div class="f"><h3>تتبّع التقدّم والإنجازات</h3><p>أيام متتالية وأوسمة ونسبة إتقان لكل وحدة، ليبقى الحماس حاضرًا.</p></div>
+  <div class="f"><h3>يعمل دون إنترنت</h3><p>بعد أول فتح وأنت متصل، يحفظ التطبيق نفسه على جهازك ويعمل بعدها في أي مكان.</p></div>
+  <div class="f"><h3>ربط مع الأستاذ</h3><p>برمز الشعبة يتابع أستاذك تقدّمك، ويمكنك استعادة تقدّمك على جهاز جديد برمز الاستعادة.</p><span class="tag">اختياري</span></div>
+ </div>
+
+ <h2 id="install">ثبّته على جهازك في دقيقة</h2>
+ <p>التثبيت من المتصفح مباشرة.</p>
+ <button class="btn y" id="ib" type="button">ثبّت الآن</button>
+ <div class="tabs" role="tablist" aria-label="نوع الجهاز">
+  <button role="tab" aria-selected="true" data-t="a">أندرويد</button>
+  <button role="tab" aria-selected="false" data-t="i">آيفون وآيباد</button>
+  <button role="tab" aria-selected="false" data-t="d">الحاسوب</button>
+ </div>
+ <div class="panel on" id="p-a" role="tabpanel"><ol>
+  <li>افتح الرابط في متصفح Chrome.</li>
+  <li>اضغط قائمة النقاط الثلاث ⋮ في الأعلى.</li>
+  <li>اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li></ol></div>
+ <div class="panel" id="p-i" role="tabpanel"><ol>
+  <li>افتح الرابط في متصفح Safari.</li>
+  <li>اضغط زر المشاركة ⬆︎ في أسفل الشاشة.</li>
+  <li>اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة».</li></ol></div>
+ <div class="panel" id="p-d" role="tabpanel"><ol>
+  <li>افتح الرابط في Chrome أو Edge.</li>
+  <li>اضغط أيقونة التثبيت في شريط العنوان.</li>
+  <li>اختر «تثبيت».</li></ol></div>
+ <div class="hint">افتح التطبيق مرة واحدة وأنت متصل بالإنترنت، ليحفظ نفسه على جهازك ويعمل بعدها دون اتصال.</div>
+</main>
+
+<footer>
+ إعداد: د. محمد الرحيمة آدم ابراهيم<br>
+ <a href="mailto:mohalrehaima@gmail.com">mohalrehaima@gmail.com</a>
+</footer>
+
+<script>
+(function(){
+ var tabs=document.querySelectorAll('.tabs button');
+ function show(k){
+  tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===k?'true':'false')});
+  ['a','i','d'].forEach(function(x){document.getElementById('p-'+x).classList.toggle('on',x===k)});
+ }
+ tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.t)})});
+ var ua=navigator.userAgent||'';
+ if(/iPhone|iPad|iPod/.test(ua))show('i');else if(/Android/.test(ua))show('a');else show('d');
+ var dp=null,ib=document.getElementById('ib');
+ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;ib.style.display='inline-block'});
+ ib.addEventListener('click',function(){if(!dp)return;dp.prompt();dp.userChoice.then(function(){dp=null;ib.style.display='none'})});
+ if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js')}catch(e){}}
+})();
+</script>
+</body></html>

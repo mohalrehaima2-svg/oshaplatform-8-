@@ -1,0 +1,11 @@
+{
+  "name": "english-steps",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 execute english-steps --local --file=sql/schema.sql",
+    "db:remote": "wrangler d1 execute english-steps --remote --file=sql/schema.sql",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /teacher.html
+Disallow: /api/
